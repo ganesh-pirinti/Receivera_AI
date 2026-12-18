@@ -19,38 +19,6 @@ Receivra AI is a concept-stage FinTech startup participating in the **IIT Madras
   - **Evidence Records**: Downloadable **PDF** and **CSV** audit evidence reports generated client-side.
   - **Settings**: Workspace theme preference, demo preferences, and local storage reset.
 
-## Tech Stack
-
-- **React 19** + **TypeScript** + **Vite**
-- **Tailwind CSS v4**
-- **Framer Motion**
-- **Lucide React**
-- **jsPDF** (client-side PDF evidence report export)
-
-## Local Setup
-
-```bash
-npm install
-npm run dev
-```
-
-Open the local URL printed by Vite (typically `http://localhost:5173`).
-
-## Production Build
-
-```bash
-npm run build
-npm run preview
-```
-
-## Deploying to Vercel
-
-This project includes `vercel.json` for single-page application routing.
-
-1. Push this repository to GitHub/GitLab/Bitbucket, or install the Vercel CLI (`npm i -g vercel`).
-2. Run `vercel` in the project root (or import the repository in the Vercel Dashboard).
-3. Framework Preset: **Vite**, Build Command: `npm run build`, Output Directory: `dist`.
-
 ## Transparency Notice
 
 Receivra AI is currently at the **concept stage**. The dashboard is an **Interactive Concept Prototype** using sample data and deterministic rule-based comparison logic in the browser. Proposed AI document extraction and accounting integrations are planned for pilot validation.
